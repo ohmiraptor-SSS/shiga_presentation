@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHIGA GUIDE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <header>
+        <h1>SHIGA GUIDE</h1>
+        <nav>
+            <ul>
+                <li><a href="shiga_presentation.html">ホーム</a></li>
+
+                <li class="dropdown">
+                    <a href="shiga_presentation.html#spot">観光</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="biwako.html">琵琶湖</a></li>
+                        <li><a href="hikone_castle.html">彦根城</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="shiga_presentation.html#craft">工芸品</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="shigarakiyaki.html">信楽焼</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="shiga_presentation.html#food">グルメ</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="ohmigyu.html">近江牛</a></li>
+                        <li><a href="akakonnyaku.html">赤こんにゃく</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- トップ -->
+
+    <div class="slideshow">
+        <div class="slides">
+            <img src="images/biwako.jpg">
+            <img src="images/hikone_castle.jpg">
+            <img src="images/shigarakiyaki.jpeg">
+            <img src="images/ohmigyu.jpg">
+            <img src="images/akakonnyaku.jpg">
+            <img src="images/biwako.jpg"> <!-- ← 1枚目コピー -->
+        </div>
+        <button onclick="prevSlide()">←</button>
+        <button onclick="nextSlide()">→</button>
+    </div>
+
+    <div class="dots">
+        <span class="active" onclick="goToSlide(0)"></span>
+        <span onclick="goToSlide(1)"></span>
+        <span onclick="goToSlide(2)"></span>
+        <span onclick="goToSlide(3)"></span>
+        <span onclick="goToSlide(4)"></span>
+    </div>
+
+
+    <br>
+
+    <h1>はじめに</h1>
+    <p>
+        　滋賀県の魅力についてまとめてみました!<br>
+        　滋賀県は、飛鳥時代に天智天皇によって大津京が置かれるなど、古くから歴史のある地域です。とくに、戦国時代では、織田信長、豊臣秀吉、明智光秀、石田三成などといった数多くの武将たちが城をもち、日本の歴史に大きな影響を与えてきた場所でもあります。<br>
+        　このような長い歴史をもつからこそ、滋賀には至る所に深い歴史があります。これからは、そんな滋賀の魅力を、歴史的観点を交えて紹介していきたいと思います!<br>
+        　滋賀は、琵琶湖だけだろというイメージが強かったり、隣の京都や奈良のほうが観光名所として人気だったりして、わざわざ「滋賀に行く」ということはあまりないかと思います。しかし、地元出身の僕は、もっと多くの人に滋賀の魅力を知ってもらい、滋賀に来てもらいたいと思っています!<br>
+    </p>
+
+
+    <!-- 観光スポット -->
+    <section id="spot">
+        <h2>観光スポット</h2>
+
+        <div class="card-container">
+            <a href="biwako.html" class="card">
+                <img src="images/biwako.jpg">
+                <h3>琵琶湖</h3>
+                <p>日本最大の湖。景色が美しく、アクティビティも楽しめる。</p>
+            </a>
+
+            <a href="hikone_castle.html" class="card">
+                <img src="images/hikone_castle.jpg">
+                <h3>彦根城</h3>
+                <p>国宝に指定された歴史あるお城。</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- 工芸品 -->
+    <section id="craft">
+        <h2>工芸品</h2>
+
+        <div class="card-container">
+            <a href="shigarakiyaki.html" class="card">
+                <img src="images/shigarakiyaki.jpeg">
+                <h3>信楽焼</h3>
+                <p>自然の土と炎が生み出す美しさと、素朴で温かみのある焼き物。</p>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- グルメ -->
+    <section id="food">
+        <h2>グルメ</h2>
+
+        <div class="card-container">
+            <a href="ohmigyu.html" class="card">
+                <img src="images/ohmigyu.jpg">
+                <h3>近江牛</h3>
+                <p>日本で最も歴史あるブランド和牛</p>
+            </a>
+
+            <a href="akakonnyaku.html" class="card">
+                <img src="images/akakonnyaku.jpg">
+                <h3>赤こんにゃく</h3>
+                <p>「赤い」こんにゃく!?</p>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- フッター -->
+    <footer>
+        <p>
+            <span>（参考文献）</span><br>
+            [1]滋賀県立琵琶湖博物館「琵琶湖の概要」，https://www.biwahaku.jp/study/lake-biwa-overview.html（閲覧:2026年6月3日）<br>
+            [2]CREX「びわ湖一周（ビワイチ）完全ガイド！自転車ルートと所要日数を解説」,
+            https://crexgroup.com/ja/travel/niche/biwaichi-cycling-guide/（更新:2025年11月4日, 閲覧:2026年6月3日）<br>
+            [3]CURATED JAPAN TRAVEL「彦根城について｜歴史や概要を詳しく解説」,
+            https://article.bespes-jt.com/ja/article/hikone-castle/（更新:2026年3月25日, 閲覧:2026年6月3日）<br>
+            [4]歴人マガジン「【徳川四天王：井伊直政】家康の天下を支えた功臣の生涯とは？」, https://rekijin.com/32985.html（更新:2020年2月1日, 閲覧:2026年6月3日）<br>
+            [5]伝統工芸メディア えさにむ「信楽焼とは？歴史・特徴・使い方から観光・購入ガイドまで徹底解説」, https://shingi-ittai.jp/articles/261/（更新:2025年6月24日,
+            閲覧:2026年6月3日）<br>
+            [6]note けいおうたぬき研究所「信楽焼たぬきの意味と役割とは？｜店先に置く理由や「実は浅い」歴史を解説」,
+            https://note.com/tanuki_keio/n/n8b05eefb6193（更新:2025年9月9日 22:34, 閲覧:2026年6月3日）<br>
+            [7]滋賀区「国会議事堂」, https://shiga-ku.tokyo/shiru/%E5%9B%BD%E4%BC%9A%E8%AD%B0%E4%BA%8B%E5%A0%82/（閲覧:2026年6月3日）<br>
+            [8]農林水産省「第56号：近江牛」, https://www.maff.go.jp/j/shokusan/gi_act/register/0056/index.html（更新:2022年5月22日,
+            閲覧2026年6月3日）<br>
+            [9]Meatbook「近江牛とは｜読み方・三大和牛で最も長い歴史と特徴を解説」, https://meatbook.jp/omi-beef/（閲覧:2026年6月3日）<br>
+            [10]滋賀県「近江牛の歴史」, https://www.pref.shiga.lg.jp/ippan/shigotosangyou/chikusan/18262.html（更新:2015年9月17日,
+            2026年6月3日）<br>
+            [11]「近江牛」生産・流通推進協議会「近江牛の定義と認証」, https://oumiushi.com/about/definition（閲覧:2026年6月3日）<br>
+            [12]農林水産省 うちの郷土料理「赤こんにゃく煮 滋賀県」,
+            https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/aka_konnyaku_ni_shiga.html（閲覧:2026年6月3日）
+        </p>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
