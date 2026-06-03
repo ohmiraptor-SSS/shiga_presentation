@@ -19,9 +19,13 @@ header {
     left: 0;
     width: 100%;
     z-index: 1000;
+    box-sizing: border-box;
+    padding: 0 10px;
+    /* ← 画面端に食い込まない */
+
 
     height: auto;
-    min-height:110px;
+    min-height: 110px;
 
     display: flex;
     flex-direction: column;
@@ -42,13 +46,23 @@ header h1 {
 }
 
 /* ナビ */
+
+nav {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* ナビ全体 */
 nav ul {
     display: flex;
     justify-content: center;
-    margin: 0;
+    align-items: center;
+    gap: 10px;
     padding: 0;
+    margin: 0;
     list-style: none;
 }
+
 
 nav li {
     margin: 0 12px;
@@ -433,11 +447,11 @@ main img {
     margin: 20px auto;
 
     width: 100%;
-    max-width:600px;
+    max-width: 600px;
     height: auto;
 
     border-radius: 12px;
-    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 }
 
 /* =========================
@@ -450,7 +464,7 @@ main img {
     margin-bottom: 25px;
 
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 
     transition: 0.25s;
 }
@@ -458,14 +472,38 @@ main img {
 /* ホバー */
 .section-block:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 
 /* =========================
    スマホ対応（ここが重要）
    ========================= */
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
+
+
+    header h1 {
+        font-size: 26px;
+        margin-bottom: 8px;
+    }
+
+    nav ul {
+        flex-wrap: nowrap;
+        /* ← 折り返さない */
+    }
+
+    nav li {
+        margin: 0 4px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        /* ← 横幅節約 */
+        font-size: 14px;
+        /* ← 小さくする */
+        white-space: nowrap;
+        /* ← 改行させない */
+    }
 
     main {
         width: 95%;
@@ -486,7 +524,8 @@ main img {
     }
 
     main h1::before {
-        display: none; /* スマホは消す */
+        display: none;
+        /* スマホは消す */
     }
 
     .section-block {
