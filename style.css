@@ -115,6 +115,10 @@ nav a:hover::after {
 
 /* メニュー本体 */
 .dropdown-menu {
+    display: flex;
+    flex-direction: column;
+    /* ←縦並びにする */
+
     position: absolute;
     top: 100%;
     left: 0;
