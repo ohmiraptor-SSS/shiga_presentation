@@ -9,7 +9,7 @@ body {
     background-color: #f5f9ff;
     color: #333;
     padding-top: 140px;
-    overflow-x:hidden;
+    overflow-x: hidden;
     /* ヘッダー分 */
 }
 
@@ -30,7 +30,7 @@ header {
 
 
     height: auto !important;
-    overflow:visible !important;
+    overflow: visible !important;
     min-height: 110px;
 
     display: flex;
@@ -267,6 +267,12 @@ footer {
     color: white;
     padding: 15px;
 }
+
+footer p {
+    word-break: break-all;
+    /* ←強制改行 */
+}
+
 
 /* スライド */
 .slideshow {
