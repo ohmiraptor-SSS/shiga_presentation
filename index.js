@@ -8,7 +8,7 @@ function toggleText() {
   }
 }
 
-
+/*スライドショー*/
 let current = 0;
 const slides = document.querySelector(".slides");
 const images = document.querySelectorAll(".slides img");
@@ -80,7 +80,7 @@ function goToSlide(n) {
   updateDots();
 }
 
-// ヘッダー非表示
+/*ヘッダー非表示*/
 let lastScroll = 0;
 
 window.addEventListener("scroll", () => {
