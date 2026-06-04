@@ -269,7 +269,7 @@ footer {
 }
 
 footer p {
-    word-break: break-word;
+    overflow-wrap: break-word;
     /* ←強制改行 */
 }
 
