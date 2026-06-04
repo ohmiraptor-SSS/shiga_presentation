@@ -536,6 +536,12 @@ main img {
         /* ←これが本命 */
     }
 
+    .dropdown-menu li {
+        display: block;
+        width: 100%;
+    }
+
+
 
     main {
         width: 95%;
