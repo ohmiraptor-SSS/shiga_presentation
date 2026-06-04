@@ -69,6 +69,11 @@ nav ul {
     list-style: none;
 }
 
+nav ul li:last-child .dropdown-menu {
+    right: 0;
+    left: auto;
+    /* ←これがポイント */
+}
 
 nav li {
     margin: 0 12px;
@@ -113,7 +118,6 @@ nav a:hover::after {
     position: absolute;
     top: 100%;
     left: 0;
-    display: block;
 
     background-color: #0077cc;
 
