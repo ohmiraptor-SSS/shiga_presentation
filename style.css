@@ -138,6 +138,12 @@ nav a:hover::after {
     pointer-events: auto;
 }
 
+/* グルメだけは右基準にする */
+.dropdown:last-child .dropdown-menu {
+    right: 0;
+    left: auto !important;
+}
+
 /* 幅揃え */
 .dropdown-menu li {
     width: 180px;
