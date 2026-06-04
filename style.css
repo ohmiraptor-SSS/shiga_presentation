@@ -531,7 +531,7 @@ main img {
     }
 
     .dropdown-menu {
-        display: block !important;
+        display: flex !important;
         flex-direction: column !important;
         /* ←これが本命 */
     }
