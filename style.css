@@ -507,7 +507,6 @@ main img {
 
 @media (max-width: 600px) {
 
-
     header h1 {
         font-size: 26px;
         margin-bottom: 8px;
@@ -530,6 +529,13 @@ main img {
         white-space: nowrap;
         /* ← 改行させない */
     }
+
+    .dropdown-menu {
+        display: block !important;
+        flex-direction: column !important;
+        /* ←これが本命 */
+    }
+
 
     main {
         width: 95%;
